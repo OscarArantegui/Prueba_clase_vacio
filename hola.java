@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-pulic class hola{
+public class hola{
 
 	public static void main(String args[]){
 
@@ -10,10 +10,10 @@ pulic class hola{
 		String nombre=tec.nextLine().trim();
 		while(nombre.isEmpty()){
 			System.out.println("No se permite un nombre nulo, vuelve a escribirlo");
-			String nombre=tec.nextLine();
+			nombre=tec.nextLine();
 		}
 		System.out.println("Hola, "+nombre);
-		tec.close()
+		tec.close();
 		
 	}
 }
